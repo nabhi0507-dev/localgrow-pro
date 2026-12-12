@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LocalGrow Pro — Websites, CRM and AI for Local Businesses</title>
+<meta name="description" content="LocalGrow Pro builds websites, apps, CRM systems, SEO, AI automation and marketing for gyms, shops, salons, restaurants and other local businesses in Bangalore.">
+<meta name="theme-color" content="#070a1c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070a1c;--ink:#f4f6ff;--mute:#a7acd0;--g1:#7c5cff;--g2:#22d3ee;--g3:#ff5ca8;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--wa:#25d366;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;line-height:1.5}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;filter:blur(7px);mix-blend-mode:screen}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.45;z-index:0;animation:dr 18s ease-in-out infinite alternate}
+.o1{width:44vmax;height:44vmax;background:var(--g1);top:-12vmax;left:-10vmax}.o2{width:36vmax;height:36vmax;background:var(--g2);bottom:-10vmax;right:-8vmax;animation-delay:-6s}.o3{width:26vmax;height:26vmax;background:var(--g3);top:40%;left:45%;opacity:.25;animation-delay:-12s}
+@keyframes dr{to{transform:translate(8vw,6vh) scale(1.2)}}
+main,nav,footer{position:relative;z-index:2}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,56px);position:sticky;top:env(safe-area-inset-top,0px);z-index:6;backdrop-filter:blur(14px);background:rgba(7,10,28,.55);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:1.2rem;letter-spacing:-.02em}.logo em{font-style:normal;background:linear-gradient(90deg,var(--g2),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .l{display:flex;gap:22px}nav .l a{color:var(--mute);text-decoration:none;font-size:.95rem}nav .l a:hover{color:var(--ink)}
+.b{display:inline-block;border:0;border-radius:999px;padding:13px 24px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;color:#fff;transition:transform .2s,box-shadow .3s}
+.b.p{background:linear-gradient(90deg,var(--g1),var(--g2));box-shadow:0 0 0 0 var(--g1)}.b.p:hover{transform:translateY(-2px);box-shadow:0 0 34px 2px var(--g1)}
+.b.s{background:var(--card);border:1px solid var(--line)}.b.s:hover{box-shadow:0 0 26px 0 var(--g2);transform:translateY(-2px)}
+.b.w{background:var(--wa);color:#04210f}.b.sm{padding:9px 16px;font-size:.9rem}
+section{padding:70px clamp(16px,4vw,56px);max-width:1180px;margin:0 auto}
+h2{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:-.03em;line-height:1.1;text-align:center;margin-bottom:10px}
+.s2{color:var(--mute);text-align:center;max-width:56ch;margin:0 auto 34px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;min-height:calc(100vh - 60px);padding-top:40px}
+.pill{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--mute);margin-bottom:18px}
+h1{font-size:clamp(2.3rem,5.6vw,4.3rem);font-weight:800;letter-spacing:-.04em;line-height:1.04;text-align:left}
+.rw{display:block;height:1.15em;background:linear-gradient(90deg,var(--g2),var(--g1),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent;transition:transform .3s,opacity .3s,filter .3s}.rw.out{transform:translateY(-.4em);opacity:0;filter:blur(8px)}
+.hl .sub{color:var(--mute);font-size:1.1rem;margin:18px 0;max-width:46ch}
+.pf{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-bottom:26px;font-size:.95rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.glass{background:var(--card);border:1px solid var(--line);border-radius:26px;backdrop-filter:blur(18px);box-shadow:0 30px 80px -30px rgba(124,92,255,.6)}
+#quote{padding:24px;position:relative;overflow:hidden;min-height:430px}
+.pb{height:5px;border-radius:9px;background:var(--line);margin-bottom:8px}.pb i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--g2),var(--g3));transition:width .4s}
+#qf small{color:var(--mute)}#qf h3{font-size:1.35rem;margin:14px 0}
+#qf .stp{animation:sl .35s}@keyframes sl{from{opacity:0;transform:translateX(24px)}}
+.tl{display:flex;flex-wrap:wrap;gap:9px}.t{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font:inherit;cursor:pointer;transition:.2s}.t:hover{border-color:var(--g2)}.t.on{background:linear-gradient(90deg,var(--g1),var(--g2));border-color:transparent}
+input,textarea,select{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:11px;font:inherit;margin-bottom:9px}input:focus,textarea:focus{outline:2px solid var(--g2)}
+.er{color:#ff9a9a;font-size:.9rem;min-height:1.3em}.nv{display:flex;gap:10px;margin-top:8px}
+.rc{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin-bottom:14px}.rc span{color:var(--mute)}
+.ok{text-align:center;padding-top:30px}.ok svg{width:90px;filter:drop-shadow(0 0 18px var(--wa))}.ok path{stroke-dasharray:60;stroke-dashoffset:60;animation:dw .7s .2s forwards}@keyframes dw{to{stroke-dashoffset:0}}
+.cf{position:fixed;top:-10px;width:9px;height:14px;z-index:30;pointer-events:none;animation:fl 1.8s ease-in forwards}@keyframes fl{to{transform:translate(var(--dx),105vh) rotate(720deg);opacity:0}}
+.ig{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:18px;max-width:900px;margin:0 auto;perspective:900px}
+.tile{aspect-ratio:1;border:0;border-radius:24px;cursor:pointer;color:#fff;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 -8px 16px rgba(0,0,0,.25) inset,0 16px 28px -10px var(--c2);animation:fo 5s ease-in-out infinite;animation-delay:var(--d);transition:transform .25s}
+.tile i{font-style:normal;font-size:2.7rem;filter:drop-shadow(0 8px 6px rgba(0,0,0,.35))}.tile b{font-size:.78rem;opacity:.0;transition:.2s}.tile:hover b,.tile:focus-visible b{opacity:1}
+.tile:hover,.tile:focus-visible{transform:translateY(-8px) rotateX(10deg) rotateY(-10deg) scale(1.08);outline:2px solid #fff;outline-offset:3px}
+@keyframes fo{50%{translate:0 -9px}}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;perspective:1000px}
+.sc{padding:24px;text-align:left;color:var(--ink);font:inherit;cursor:pointer;transition:transform .25s,box-shadow .3s;transform-style:preserve-3d}
+.sc:hover{transform:rotateX(6deg) rotateY(-6deg) translateY(-6px);box-shadow:0 30px 60px -20px var(--g1)}
+.sc i{font-style:normal;font-size:2.4rem;display:block;margin-bottom:10px}.sc h3{font-size:1.15rem}.sc p{color:var(--mute);font-size:.93rem;margin:6px 0 12px}.sc u{color:var(--g2);font-size:.9rem;text-decoration:none}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;text-align:center}.st div{padding:24px 10px}.st b{display:block;font-size:2.8rem;letter-spacing:-.04em;background:linear-gradient(90deg,var(--g2),var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}.st span{color:var(--mute)}
+.cs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.cs .glass{padding:16px}
+.mk{height:140px;border-radius:12px;background:linear-gradient(135deg,var(--c1),var(--c2));position:relative;overflow:hidden;margin-bottom:12px}.mk:before{content:"";position:absolute;left:12px;right:12px;top:12px;height:10px;border-radius:5px;background:rgba(255,255,255,.35)}.mk:after{content:"";position:absolute;left:12px;width:55%;bottom:14px;height:70px;border-radius:10px;background:rgba(255,255,255,.22)}
+.cs small{color:var(--mute)}
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;align-items:stretch}.pc{padding:28px;display:flex;flex-direction:column;gap:6px}.pc.hot{border-color:var(--g2);box-shadow:0 0 60px -10px var(--g2);transform:scale(1.03)}
+.pc em{font-style:normal;color:var(--g2);font-size:.85rem}.pc strong{font-size:2.3rem;letter-spacing:-.03em}.pc ul{list-style:none;padding:0;margin:8px 0 16px;color:var(--mute);flex:1}.pc li:before{content:"✓ ";color:var(--g2)}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:10px;max-width:760px;margin-left:auto;margin-right:auto}summary{cursor:pointer;font-weight:600}details p{color:var(--mute);margin-top:8px}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:26px}.ct p{color:var(--mute);margin-bottom:8px}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:center;padding:30px 16px 110px;border-top:1px solid var(--line);color:var(--mute)}footer a{color:var(--ink);text-decoration:none}
+.rv{opacity:0;transform:translateY(28px);transition:.7s}.rv.in{opacity:1;transform:none}
+.wa{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;font-size:1.7rem;text-decoration:none;z-index:8;animation:pu 2.4s infinite}@keyframes pu{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 22px rgba(37,211,102,0)}}
+.cb{position:fixed;left:max(18px,env(safe-area-inset-left,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:8;background:linear-gradient(90deg,var(--g1),var(--g3));color:#fff;border:0;border-radius:999px;padding:14px 18px;font:inherit;font-weight:600;cursor:pointer}
+.pn{position:fixed;z-index:12;display:none;background:#0d1130;color:var(--ink)}.pn.on{display:flex}
+#cp{left:max(12px,env(safe-area-inset-left,0px));right:12px;bottom:calc(82px + env(safe-area-inset-bottom,0px));max-width:380px;max-height:70vh;flex-direction:column;border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+#cm{padding:16px;overflow:auto;display:flex;flex-direction:column;gap:10px;flex:1}.m{background:var(--card);border-radius:16px;padding:10px 14px;max-width:88%;font-size:.95rem}.m.u{align-self:flex-end;background:var(--g1)}
+#co{padding:12px;display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line)}#co button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 12px;font:inherit;font-size:.88rem;cursor:pointer}
+#pg{inset:0;z-index:14;background:var(--bg);overflow:auto;padding:calc(18px + env(safe-area-inset-top,0px)) clamp(16px,4vw,48px) 60px;flex-direction:column}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;max-width:980px}.cards div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--g2);border-radius:18px;padding:20px}.cards p{color:var(--mute);font-size:.95rem}
+#ov{position:fixed;inset:0;z-index:10;background:radial-gradient(100% 80% at 50% 40%,#1b1450,var(--bg));display:none;overflow:hidden}#ov.on{display:block;animation:fd .3s}@keyframes fd{from{opacity:0}}
+#close{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:16px;z-index:3}
+#orb{position:absolute;left:50%;top:44%;width:0;height:0}
+#core{position:absolute;width:clamp(96px,22vw,150px);aspect-ratio:1;margin:calc(clamp(96px,22vw,150px)/-2) 0 0 calc(clamp(96px,22vw,150px)/-2);border-radius:34px;display:grid;place-items:center;font-size:clamp(3rem,10vw,5rem);background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 0 80px -6px var(--c2);animation:sp 6s ease-in-out infinite}@keyframes sp{50%{transform:rotateY(25deg) rotateX(-8deg)}}
+.svc{position:absolute;width:92px;height:62px;margin:-31px 0 0 -46px;border-radius:18px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px);color:var(--ink);font:inherit;font-size:.72rem;line-height:1.15;display:grid;place-items:center;text-align:center;padding:6px;cursor:pointer;opacity:0;transform:scale(.2);transition:transform .6s cubic-bezier(.2,1.2,.3,1),opacity .4s,background .2s}
+.svc.on{opacity:1;transform:translate(var(--x),var(--y)) scale(1)}.svc:hover,.svc:focus-visible,.svc.sel{background:var(--c2);outline:2px solid #fff}
+#info{position:absolute;left:0;right:0;bottom:0;padding:18px clamp(16px,4vw,48px) calc(22px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.07);backdrop-filter:blur(12px);border-top:1px solid var(--line);text-align:center}#info p{color:var(--mute);margin:6px auto 12px;max-width:54ch}
+.i3{width:58%;height:58%;transform:translateZ(34px);filter:drop-shadow(0 10px 8px rgba(0,0,0,.35));pointer-events:none}.tile{position:relative;transform-style:preserve-3d}.tile:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(160deg,rgba(255,255,255,.38),transparent 45%);pointer-events:none}
+.sc .ib{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;margin-bottom:12px;background:linear-gradient(145deg,var(--c1),var(--c2));box-shadow:0 12px 24px -8px var(--c2),inset 0 1px 0 rgba(255,255,255,.5);transform:translateZ(30px)}.sc .ib svg{width:70%;height:70%;transform:none;filter:drop-shadow(0 5px 4px rgba(0,0,0,.3))}#core svg{width:62%;height:62%;filter:drop-shadow(0 12px 8px rgba(0,0,0,.4))}
+.lg{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 10px;font:inherit;margin:0 8px 0 0;width:auto}.lg option{background:#0d1130}
+@media(max-width:900px){.hero{grid-template-columns:1fr}nav .l{display:none}.ct{grid-template-columns:1fr}.pc.hot{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#fx{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="gw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#cfd8ff"/></linearGradient></defs></svg><canvas id="fx"></canvas><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<nav><div class="logo">LocalGrow <em>Pro</em></div><div class="l"><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div><div style="display:flex;align-items:center"><select id="lg" class="lg" aria-label="Language"><option value="0">English</option><option value="1">हिन्दी</option><option value="2">ಕನ್ನಡ</option></select><a class="b w sm" data-wa target="_blank" rel="noopener">WhatsApp us</a></div></nav>
+<main>
+<section class="hero" id="top">
+ <div class="hl">
+  <span class="pill">Digital agency for local businesses · Bangalore</span>
+  <h1>Grow Your Business With <span id="rw" class="rw">Websites</span></h1>
+  <p class="sub">Helping local businesses generate more leads, automate operations, increase visibility, and scale with modern technology.</p>
+  <ul class="pf"><li>✅ Free preview before you pay</li><li>✅ Reply within 24 hours</li><li>✅ Mobile-first, WhatsApp-ready</li><li>✅ Support after launch</li></ul>
+  <div class="cta"><a class="b p" href="#quote">Get Free Consultation</a><a class="b s" href="#services">View Services</a></div>
+ </div>
+ <div class="glass" id="quote"><div id="qf"></div></div>
+</section>
+<section id="biz" class="rv"><h2>Which business do you run?</h2><p class="s2">Tap your icon to see the website we’ll build for you.</p><div class="ig" id="ig"></div></section>
+<section id="services" class="rv"><h2>Everything your business needs to grow</h2><p class="s2">Tap a service to explore what’s inside.</p><div class="sg" id="sg"></div></section>
+<section class="rv"><div class="st glass">
+ <div><b data-n="8">0</b><span>Services under one roof</span></div><div><b data-n="9">0</b><span>Business types supported</span></div><div><b data-n="24" data-s="h">0</b><span>Reply time</span></div><div><b data-n="100" data-s="%">0</b><span>You own your website</span></div></div></section>
+<section id="samples" class="rv"><h2>What we can build for you</h2><p class="s2">Sample concepts to show the style. We’ll share real project results here as we complete them.</p>
+ <div class="cs">
+ <div class="glass"><div class="mk" style="--c1:#ff8a5c;--c2:#e8366b"></div><h3>Gym website</h3><small>Concept · plans, timetable, trainer profiles, renewals</small></div>
+ <div class="glass"><div class="mk" style="--c1:#ff6b6b;--c2:#b5179e"></div><h3>Restaurant ordering app</h3><small>Concept · digital menu, table booking, WhatsApp orders</small></div>
+ <div class="glass"><div class="mk" style="--c1:#5cc8ff;--c2:#3b5bff"></div><h3>CRM dashboard</h3><small>Concept · lead tracking, pipeline, reminders, reports</small></div></div></section>
+<section id="pricing" class="rv"><h2>Simple prices, no surprises</h2><p class="s2">Starting prices. We’ll confirm the final quote after a quick chat.</p>
+ <div class="pr">
+ <div class="glass pc"><h3>Starter</h3><strong>₹19,999</strong><ul><li>Website</li><li>Mobile responsive</li><li>WhatsApp integration</li></ul><button class="b s" data-plan="Starter">Choose Starter</button></div>
+ <div class="glass pc hot"><em>★ Recommended</em><h3>Growth</h3><strong>₹49,999</strong><ul><li>Multi-page website</li><li>SEO setup</li><li>Lead forms</li><li>Google Business</li></ul><button class="b p" data-plan="Growth">Choose Growth</button></div>
+ <div class="glass pc"><h3>Premium</h3><strong>₹99,999</strong><ul><li>CRM</li><li>AI features</li><li>Marketing setup</li><li>Analytics dashboard</li></ul><button class="b s" data-plan="Premium">Choose Premium</button></div></div></section>
+<section id="faq" class="rv"><h2>Questions, answered</h2><p class="s2"></p>
+<details><summary>How long does development take?</summary><p>Most small-business websites take 1 to 3 weeks once we have your content. Apps and CRMs take longer; we’ll give you a date before we start.</p></details>
+<details><summary>Do you provide hosting?</summary><p>Yes. We set up your domain and hosting in your name, and can manage them for you.</p></details>
+<details><summary>Can I update content myself?</summary><p>Yes. We can add an easy editor, or you can send changes on WhatsApp.</p></details>
+<details><summary>Do you offer support?</summary><p>Yes. Launch support is included, and monthly support plans are optional.</p></details>
+<details><summary>What payment methods are accepted?</summary><p>UPI and bank transfer. A common split is 50% advance and 50% before launch.</p></details></section>
+<section id="contact" class="rv"><h2>Let’s talk</h2><p class="s2">Send your details and we’ll reply within 24 hours.</p>
+ <div class="glass ct"><div><input id="cn" placeholder="Name" autocomplete="name"><input id="ce" placeholder="Email" type="email" autocomplete="email"><input id="cph" placeholder="Phone" type="tel" autocomplete="tel"><textarea id="cm2" rows="3" placeholder="Message"></textarea><p class="er" id="cer"></p><button class="b p" id="csend">Send on WhatsApp</button></div>
+ <div><h3>Contact</h3><p>📞 Phone and WhatsApp: +91 90191 44863</p><p>📍 Bangalore, Karnataka</p><p>🕘 We reply within 24 hours</p><a class="b w" data-wa target="_blank" rel="noopener">Chat on WhatsApp</a></div></div></section>
+</main>
+<footer><a href="#about">About</a><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="#contract">Contract</a><span>© 2026 LocalGrow Pro, Bangalore</span></footer>
+<a class="wa" data-wa target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+<button class="cb" id="cbo">🤖 AI assistant</button>
+<div class="pn" id="cp" role="dialog" aria-label="AI assistant"><div id="cm"></div><div id="co"></div></div>
+<div class="pn" id="pg"></div>
+<div id="ov" role="dialog" aria-modal="true"><button class="b s sm" id="close">← Back</button><div id="orb"><div id="core"></div></div>
+ <div id="info"><h3 id="it"></h3><p id="id"></p><button class="b p" id="ic">Get Free Consultation</button></div></div>
+<script>
+var PHONE="919019144863";
+/* 3D line icons: each glyph is drawn twice (shadow + gradient) for an extruded look */
+var G={'🌐':'<circle cx=24 cy=24 r=15 /><ellipse cx=24 cy=24 rx=6.5 ry=15 /><path d=M9,24h30 />','🛍':'<path d=M10,17h28l-2,22H12z /><path d=M18,17a6,6,0,0,1,12,0 />','📱':'<rect x=14 y=6 width=20 height=36 rx=5 /><path d=M21,36h6 />','📇':'<circle cx=24 cy=16 r=6 /><path d=M10,40c0-8,6-12,14-12s14,4,14,12 />','🔎':'<circle cx=21 cy=21 r=11 /><path d=M30,30l11,11 />','📣':'<path d=M8,20v8h8l16,9V11L16,20z /><path d=M38,18c2,3,2,9,0,12 />','🤖':'<rect x=10 y=14 width=28 height=22 rx=6 /><circle cx=19 cy=25 r=2.5 /><circle cx=29 cy=25 r=2.5 /><path d=M24,14V8 />','🎨':'<path d=M10,38l4-10,18-18,6,6-18,18z /><path d=M28,14l6,6 />',
+'🏋':'<path d=M6,19v10M12,14v20M36,14v20M42,19v10M12,24h24 />','🛒':'<path d=M5,8h6l4,22h22l4-16H13 /><circle cx=18 cy=39 r=2.5 /><circle cx=34 cy=39 r=2.5 />','🚗':'<path d=M8,30l4-11q1-3,4-3h16q3,0,4,3l4,11v7H8z /><circle cx=15 cy=33 r=2 /><circle cx=33 cy=33 r=2 />','💈':'<circle cx=14 cy=34 r=5 /><circle cx=34 cy=34 r=5 /><path d=M17,30L36,8M31,30L12,8 />','🍽':'<path d=M14,6v12a4,4,0,0,0,8,0V6M18,6v36M34,42V6c-5,4-6,12-6,18h6 />','🏥':'<rect x=8 y=8 width=32 height=32 rx=8 /><path d=M24,15v18M15,24h18 />','🎓':'<path d=M4,18l20-9,20,9-20,9z /><path d=M12,23v10c6,5,18,5,24,0V23 />','🏠':'<path d=M6,24L24,8l18,16M12,21v19h24V21 /><path d=M20,40V30h8v10 />','🏪':'<path d=M8,19l3-10h26l3,10c0,3-2,5-5,5s-5-2-5-5c0,3-2,5-5,5s-5-2-5-5c0,3-2,5-5,5s-5-2-5-5zM10,25v15h28V25 />'};
+function ic(e){var g=G[e.replace(/\uFE0F/g,'')];return g?'<svg class=i3 viewBox="0 0 48 48" fill=none stroke-linecap=round stroke-linejoin=round><g stroke=rgba(0,0,0,.35) stroke-width=5 transform="translate(1.5 3)">'+g+'</g><g stroke=url(#gw) stroke-width=4.2>'+g+'</g></svg>':e}
+/* languages: 0 English, 1 Hindi, 2 Kannada */
+var L=0;
+var D={'Services':['सेवाएँ','ಸೇವೆಗಳು'],'Pricing':['कीमतें','ಬೆಲೆಗಳು'],'FAQ':['सवाल-जवाब','ಪ್ರಶ್ನೋತ್ತರ'],'Contact':['संपर्क','ಸಂಪರ್ಕ'],'WhatsApp us':['WhatsApp करें','WhatsApp ಮಾಡಿ'],
+'Grow Your Business With':['अपना व्यवसाय बढ़ाएँ','ನಿಮ್ಮ ವ್ಯವಹಾರ ಬೆಳೆಸಿ'],
+'Helping local businesses generate more leads, automate operations, increase visibility, and scale with modern technology.':['हम स्थानीय व्यवसायों को ज़्यादा ग्राहक पाने, काम ऑटोमेट करने, पहचान बढ़ाने और आधुनिक तकनीक से आगे बढ़ने में मदद करते हैं।','ಸ್ಥಳೀಯ ವ್ಯವಹಾರಗಳಿಗೆ ಹೆಚ್ಚು ಗ್ರಾಹಕರನ್ನು ಪಡೆಯಲು, ಕೆಲಸ ಸ್ವಯಂಚಾಲಿತಗೊಳಿಸಲು, ಗುರುತು ಹೆಚ್ಚಿಸಲು ಮತ್ತು ಆಧುನಿಕ ತಂತ್ರಜ್ಞಾನದಿಂದ ಬೆಳೆಯಲು ನಾವು ಸಹಾಯ ಮಾಡುತ್ತೇವೆ.'],
+'✅ Free preview before you pay':['✅ पैसे देने से पहले मुफ़्त प्रीव्यू','✅ ಹಣ ಕೊಡುವ ಮುನ್ನ ಉಚಿತ ಪ್ರಿವ್ಯೂ'],'✅ Reply within 24 hours':['✅ 24 घंटे में जवाब','✅ 24 ಗಂಟೆಯೊಳಗೆ ಉತ್ತರ'],'✅ Mobile-first, WhatsApp-ready':['✅ मोबाइल और WhatsApp के लिए तैयार','✅ ಮೊಬೈಲ್ ಮತ್ತು WhatsApp ಗೆ ಸಿದ್ಧ'],'✅ Support after launch':['✅ लॉन्च के बाद सहायता','✅ ಲಾಂಚ್ ನಂತರ ಬೆಂಬಲ'],
+'Get Free Consultation':['मुफ़्त सलाह पाएँ','ಉಚಿತ ಸಲಹೆ ಪಡೆಯಿರಿ'],'View Services':['सेवाएँ देखें','ಸೇವೆಗಳನ್ನು ನೋಡಿ'],
+'Which business do you run?':['आप कौन सा व्यवसाय चलाते हैं?','ನೀವು ಯಾವ ವ್ಯವಹಾರ ನಡೆಸುತ್ತೀರಿ?'],'Tap your icon to see the website we’ll build for you.':['अपना आइकन दबाएँ और देखें कि हम आपके लिए कैसी वेबसाइट बनाएँगे।','ನಿಮ್ಮ ಐಕಾನ್ ಒತ್ತಿ, ನಾವು ನಿಮಗಾಗಿ ಮಾಡುವ ವೆಬ್‌ಸೈಟ್ ನೋಡಿ.'],
+'Everything your business needs to grow':['आपके व्यवसाय को बढ़ाने के लिए सब कुछ','ನಿಮ್ಮ ವ್ಯವಹಾರ ಬೆಳೆಯಲು ಬೇಕಾದ ಎಲ್ಲವೂ'],'Tap a service to explore what’s inside.':['किसी सेवा पर दबाएँ और जानें उसमें क्या है।','ಒಂದು ಸೇವೆಯನ್ನು ಒತ್ತಿ, ಅದರಲ್ಲಿ ಏನಿದೆ ನೋಡಿ.'],'Explore →':['देखें →','ನೋಡಿ →'],
+'Simple prices, no surprises':['सीधी कीमत, कोई छिपा खर्च नहीं','ಸರಳ ಬೆಲೆ, ಗುಪ್ತ ಶುಲ್ಕವಿಲ್ಲ'],'Starting prices. We’ll confirm the final quote after a quick chat.':['शुरुआती कीमतें। छोटी बातचीत के बाद हम अंतिम कोट बताएँगे।','ಆರಂಭಿಕ ಬೆಲೆಗಳು. ಸಣ್ಣ ಮಾತುಕತೆಯ ನಂತರ ಅಂತಿಮ ಬೆಲೆ ತಿಳಿಸುತ್ತೇವೆ.'],
+'Starter':['स्टार्टर','ಸ್ಟಾರ್ಟರ್'],'Growth':['ग्रोथ','ಗ್ರೋತ್'],'Premium':['प्रीमियम','ಪ್ರೀಮಿಯಂ'],'Choose Starter':['स्टार्टर चुनें','ಸ್ಟಾರ್ಟರ್ ಆಯ್ಕೆಮಾಡಿ'],'Choose Growth':['ग्रोथ चुनें','ಗ್ರೋತ್ ಆಯ್ಕೆಮಾಡಿ'],'Choose Premium':['प्रीमियम चुनें','ಪ್ರೀಮಿಯಂ ಆಯ್ಕೆಮಾಡಿ'],'★ Recommended':['★ अनुशंसित','★ ಶಿಫಾರಸು'],
+'Let’s talk':['बात करें','ಮಾತನಾಡೋಣ'],'Send your details and we’ll reply within 24 hours.':['अपनी जानकारी भेजें, हम 24 घंटे में जवाब देंगे।','ನಿಮ್ಮ ವಿವರ ಕಳುಹಿಸಿ, 24 ಗಂಟೆಯೊಳಗೆ ಉತ್ತರಿಸುತ್ತೇವೆ.'],'Send on WhatsApp':['WhatsApp पर भेजें','WhatsApp ನಲ್ಲಿ ಕಳುಹಿಸಿ'],'Chat on WhatsApp':['WhatsApp पर चैट करें','WhatsApp ನಲ್ಲಿ ಚಾಟ್ ಮಾಡಿ'],
+'About':['हमारे बारे में','ನಮ್ಮ ಬಗ್ಗೆ'],'Terms':['शर्तें','ನಿಯಮಗಳು'],'Privacy':['गोपनीयता','ಗೌಪ್ಯತೆ'],'Contract':['अनुबंध','ಒಪ್ಪಂದ'],'🤖 AI assistant':['🤖 AI सहायक','🤖 AI ಸಹಾಯಕ'],'← Back':['← वापस','← ಹಿಂದೆ'],'Back':['वापस','ಹಿಂದೆ'],'Next':['आगे','ಮುಂದೆ'],'Review':['जाँचें','ಪರಿಶೀಲಿಸಿ'],
+'Which service do you need?':['आपको कौन सी सेवा चाहिए?','ನಿಮಗೆ ಯಾವ ಸೇವೆ ಬೇಕು?'],'What’s your project budget?':['आपका बजट कितना है?','ನಿಮ್ಮ ಬಜೆಟ್ ಎಷ್ಟು?'],'What type of business?':['कौन सा व्यवसाय?','ಯಾವ ರೀತಿಯ ವ್ಯವಹಾರ?'],'Your contact details':['आपकी संपर्क जानकारी','ನಿಮ್ಮ ಸಂಪರ್ಕ ವಿವರ'],'Tell us your requirements':['अपनी ज़रूरतें बताएँ','ನಿಮ್ಮ ಅವಶ್ಯಕತೆ ತಿಳಿಸಿ'],'Review your request':['अपना अनुरोध जाँचें','ನಿಮ್ಮ ವಿನಂತಿ ಪರಿಶೀಲಿಸಿ'],'Step':['चरण','ಹಂತ'],
+'Service':['सेवा','ಸೇವೆ'],'Budget':['बजट','ಬಜೆಟ್'],'Business':['व्यवसाय','ವ್ಯವಹಾರ'],'Name':['नाम','ಹೆಸರು'],'Phone':['फ़ोन','ಫೋನ್'],'Plan':['प्लान','ಪ್ಲಾನ್'],'Email':['ईमेल','ಇಮೇಲ್'],'Message':['संदेश','ಸಂದೇಶ'],'Email (optional)':['ईमेल (वैकल्पिक)','ಇಮೇಲ್ (ಐಚ್ಛಿಕ)'],'Business name':['व्यवसाय का नाम','ವ್ಯವಹಾರದ ಹೆಸರು'],'What should the website or system do?':['वेबसाइट या सिस्टम क्या करे?','ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ಸಿಸ್ಟಮ್ ಏನು ಮಾಡಬೇಕು?'],'Thank you!':['धन्यवाद!','ಧನ್ಯವಾದ!'],'Tap send in WhatsApp to share your request. Our team will contact you within 24 hours.':['अपना अनुरोध भेजने के लिए WhatsApp में सेंड दबाएँ। हमारी टीम 24 घंटे में संपर्क करेगी।','ವಿನಂತಿ ಕಳುಹಿಸಲು WhatsApp ನಲ್ಲಿ ಸೆಂಡ್ ಒತ್ತಿ. ನಮ್ಮ ತಂಡ 24 ಗಂಟೆಯೊಳಗೆ ಸಂಪರ್ಕಿಸುತ್ತದೆ.'],'What your website can do for your customers.':['आपकी वेबसाइट आपके ग्राहकों के लिए क्या कर सकती है।','ನಿಮ್ಮ ವೆಬ್‌ಸೈಟ್ ಗ್ರಾಹಕರಿಗಾಗಿ ಏನು ಮಾಡಬಲ್ಲದು.'],
+'Websites':['वेबसाइट','ವೆಬ್‌ಸೈಟ್'],'Website':['वेबसाइट','ವೆಬ್‌ಸೈಟ್'],'Mobile Apps':['मोबाइल ऐप','ಮೊಬೈಲ್ ಆ್ಯಪ್'],'Mobile App':['मोबाइल ऐप','ಮೊಬೈಲ್ ಆ್ಯಪ್'],'CRM Systems':['CRM सिस्टम','CRM ಸಿಸ್ಟಮ್'],'AI Automation':['AI ऑटोमेशन','AI ಆಟೋಮೇಶನ್'],'SEO Growth':['SEO ग्रोथ','SEO ಬೆಳವಣಿಗೆ'],'Marketing':['मार्केटिंग','ಮಾರ್ಕೆಟಿಂಗ್'],'E-Commerce':['ई-कॉमर्स','ಇ-ಕಾಮರ್ಸ್'],'Lead Generation':['लीड जनरेशन','ಲೀಡ್ ಜನರೇಷನ್'],'Design':['डिज़ाइन','ವಿನ್ಯಾಸ'],
+'Gym':['जिम','ಜಿಮ್'],'Supermarket':['सुपरमार्केट','ಸೂಪರ್‌ಮಾರ್ಕೆಟ್'],'Car Wash':['कार वॉश','ಕಾರ್ ವಾಶ್'],'Salon':['सैलून','ಸಲೂನ್'],'Restaurant':['रेस्टोरेंट','ರೆಸ್ಟೋರೆಂಟ್'],'Hospital':['अस्पताल','ಆಸ್ಪತ್ರೆ'],'School':['स्कूल','ಶಾಲೆ'],'Real Estate':['रियल एस्टेट','ರಿಯಲ್ ಎಸ್ಟೇಟ್'],'Local Shop':['स्थानीय दुकान','ಸ್ಥಳೀಯ ಅಂಗಡಿ'],'Other':['अन्य','ಇತರೆ'],'Customer CRM':['ग्राहक CRM','ಗ್ರಾಹಕ CRM'],
+'Website Development':['वेबसाइट बनवाना','ವೆಬ್‌ಸೈಟ್ ಅಭಿವೃದ್ಧಿ'],'Business sites, landing pages and booking systems.':['बिज़नेस साइट, लैंडिंग पेज और बुकिंग सिस्टम।','ವ್ಯವಹಾರ ಸೈಟ್, ಲ್ಯಾಂಡಿಂಗ್ ಪೇಜ್ ಮತ್ತು ಬುಕಿಂಗ್ ಸಿಸ್ಟಮ್.'],'Online stores that take orders and payments.':['ऑर्डर और पेमेंट लेने वाले ऑनलाइन स्टोर।','ಆರ್ಡರ್ ಮತ್ತು ಪಾವತಿ ಸ್ವೀಕರಿಸುವ ಆನ್‌ಲೈನ್ ಅಂಗಡಿ.'],'Android, iOS and hybrid apps for your customers.':['आपके ग्राहकों के लिए Android, iOS और हाइब्रिड ऐप।','ನಿಮ್ಮ ಗ್ರಾಹಕರಿಗೆ Android, iOS ಮತ್ತು ಹೈಬ್ರಿಡ್ ಆ್ಯಪ್.'],'CRM Solutions':['CRM समाधान','CRM ಪರಿಹಾರ'],'Know every lead and customer in one place.':['हर लीड और ग्राहक की जानकारी एक जगह।','ಪ್ರತಿ ಲೀಡ್ ಮತ್ತು ಗ್ರಾಹಕರ ಮಾಹಿತಿ ಒಂದೇ ಕಡೆ.'],'SEO Services':['SEO सेवाएँ','SEO ಸೇವೆಗಳು'],'Be found on Google when locals search.':['लोग Google पर खोजें तो आप मिलें।','ಸ್ಥಳೀಯರು Google ನಲ್ಲಿ ಹುಡುಕಿದಾಗ ನೀವು ಕಾಣಿಸಿ.'],'Digital Marketing':['डिजिटल मार्केटिंग','ಡಿಜಿಟಲ್ ಮಾರ್ಕೆಟಿಂಗ್'],'Ads and campaigns that bring real enquiries.':['असली पूछताछ लाने वाले विज्ञापन और कैंपेन।','ನಿಜವಾದ ವಿಚಾರಣೆ ತರುವ ಜಾಹೀರಾತು ಮತ್ತು ಕ್ಯಾಂಪೇನ್.'],'Chatbots and workflows that save you hours.':['चैटबॉट और वर्कफ़्लो जो आपके घंटे बचाएँ।','ಗಂಟೆಗಳ ಸಮಯ ಉಳಿಸುವ ಚಾಟ್‌ಬಾಟ್ ಮತ್ತು ವರ್ಕ್‌ಫ್ಲೋ.'],'Graphic Design':['ग्राफ़िक डिज़ाइन','ಗ್ರಾಫಿಕ್ ವಿನ್ಯಾಸ'],'A look your customers remember.':['ऐसा लुक जो ग्राहकों को याद रहे।','ಗ್ರಾಹಕರು ನೆನಪಿಡುವ ನೋಟ.'],
+'Business websites':['बिज़नेस वेबसाइट','ವ್ಯವಹಾರ ವೆಬ್‌ಸೈಟ್'],'Landing pages':['लैंडिंग पेज','ಲ್ಯಾಂಡಿಂಗ್ ಪೇಜ್'],'Portfolio sites':['पोर्टफ़ोलियो साइट','ಪೋರ್ಟ್‌ಫೋಲಿಯೊ ಸೈಟ್'],'Dynamic websites':['डायनामिक वेबसाइट','ಡೈನಾಮಿಕ್ ವೆಬ್‌ಸೈಟ್'],'Booking systems':['बुकिंग सिस्टम','ಬುಕಿಂಗ್ ಸಿಸ್ಟಮ್'],'Mobile-first design':['मोबाइल-पहले डिज़ाइन','ಮೊಬೈಲ್-ಮೊದಲ ವಿನ್ಯಾಸ'],'Fast loading':['तेज़ लोडिंग','ವೇಗದ ಲೋಡಿಂಗ್'],'WhatsApp button':['WhatsApp बटन','WhatsApp ಬಟನ್'],
+'Online stores':['ऑनलाइन स्टोर','ಆನ್‌ಲೈನ್ ಅಂಗಡಿ'],'Product management':['प्रोडक्ट मैनेजमेंट','ಉತ್ಪನ್ನ ನಿರ್ವಹಣೆ'],'Payment gateways':['पेमेंट गेटवे','ಪಾವತಿ ಗೇಟ್‌ವೇ'],'Order tracking':['ऑर्डर ट्रैकिंग','ಆರ್ಡರ್ ಟ್ರ್ಯಾಕಿಂಗ್'],'Discount codes':['डिस्काउंट कोड','ರಿಯಾಯಿತಿ ಕೋಡ್'],'Stock overview':['स्टॉक की जानकारी','ಸ್ಟಾಕ್ ವಿವರ'],'Customer accounts':['ग्राहक अकाउंट','ಗ್ರಾಹಕ ಖಾತೆ'],'Delivery slots':['डिलीवरी समय','ಡೆಲಿವರಿ ಸಮಯ'],
+'Android apps':['Android ऐप','Android ಆ್ಯಪ್'],'iOS apps':['iOS ऐप','iOS ಆ್ಯಪ್'],'Hybrid apps':['हाइब्रिड ऐप','ಹೈಬ್ರಿಡ್ ಆ್ಯಪ್'],'Push alerts':['पुश अलर्ट','ಪುಶ್ ಅಲರ್ಟ್'],'In-app booking':['ऐप में बुकिंग','ಆ್ಯಪ್‌ನಲ್ಲಿ ಬುಕಿಂಗ್'],'Loyalty points':['लॉयल्टी पॉइंट','ಲಾಯಲ್ಟಿ ಪಾಯಿಂಟ್'],'Easy updates':['आसान अपडेट','ಸುಲಭ ಅಪ್‌ಡೇಟ್'],'Store publishing':['स्टोर पर प्रकाशन','ಸ್ಟೋರ್‌ನಲ್ಲಿ ಪ್ರಕಟಣೆ'],
+'Lead tracking':['लीड ट्रैकिंग','ಲೀಡ್ ಟ್ರ್ಯಾಕಿಂಗ್'],'Customer database':['ग्राहक डेटाबेस','ಗ್ರಾಹಕ ಡೇಟಾಬೇಸ್'],'Pipeline management':['पाइपलाइन प्रबंधन','ಪೈಪ್‌ಲೈನ್ ನಿರ್ವಹಣೆ'],'Task reminders':['काम की याद','ಕೆಲಸದ ಜ್ಞಾಪನೆ'],'Reports':['रिपोर्ट','ವರದಿಗಳು'],'Analytics':['एनालिटिक्स','ವಿಶ್ಲೇಷಣೆ'],'Integrations':['इंटीग्रेशन','ಇಂಟಿಗ್ರೇಷನ್'],'Automation':['ऑटोमेशन','ಆಟೋಮೇಶನ್'],
+'Technical SEO':['टेक्निकल SEO','ತಾಂತ್ರಿಕ SEO'],'Local SEO':['लोकल SEO','ಸ್ಥಳೀಯ SEO'],'Keyword work':['कीवर्ड का काम','ಕೀವರ್ಡ್ ಕೆಲಸ'],'Google ranking':['Google रैंकिंग','Google ರ‍್ಯಾಂಕಿಂಗ್'],'Google Business':['Google बिज़नेस','Google ಬಿಸಿನೆಸ್'],'Speed tuning':['स्पीड सुधार','ವೇಗ ಸುಧಾರಣೆ'],'Content ideas':['कंटेंट आइडिया','ವಿಷಯ ಐಡಿಯಾ'],'Monthly reports':['मासिक रिपोर्ट','ಮಾಸಿಕ ವರದಿ'],
+'Facebook ads':['Facebook विज्ञापन','Facebook ಜಾಹೀರಾತು'],'Google ads':['Google विज्ञापन','Google ಜಾಹೀರಾತು'],'Social media':['सोशल मीडिया','ಸೋಷಿಯಲ್ ಮೀಡಿಯಾ'],'Email campaigns':['ईमेल कैंपेन','ಇಮೇಲ್ ಕ್ಯಾಂಪೇನ್'],'WhatsApp offers':['WhatsApp ऑफ़र','WhatsApp ಆಫರ್'],'Creatives':['क्रिएटिव','ಕ್ರಿಯೇಟಿವ್'],'Lead forms':['लीड फ़ॉर्म','ಲೀಡ್ ಫಾರ್ಮ್'],'Ad reports':['विज्ञापन रिपोर्ट','ಜಾಹೀರಾತು ವರದಿ'],
+'Chatbots':['चैटबॉट','ಚಾಟ್‌ಬಾಟ್'],'Workflow automation':['वर्कफ़्लो ऑटोमेशन','ವರ್ಕ್‌ಫ್ಲೋ ಆಟೋಮೇಶನ್'],'AI customer support':['AI ग्राहक सहायता','AI ಗ್ರಾಹಕ ಬೆಂಬಲ'],'Lead qualification':['लीड की जाँच','ಲೀಡ್ ಅರ್ಹತೆ ಪರಿಶೀಲನೆ'],'Auto replies':['ऑटो जवाब','ಸ್ವಯಂ ಉತ್ತರ'],'Booking assistant':['बुकिंग सहायक','ಬುಕಿಂಗ್ ಸಹಾಯಕ'],'Follow-ups':['फ़ॉलो-अप','ಫಾಲೋ-ಅಪ್'],'Data entry':['डेटा एंट्री','ಡೇಟಾ ಎಂಟ್ರಿ'],
+'Branding':['ब्रांडिंग','ಬ್ರ್ಯಾಂಡಿಂಗ್'],'Social creatives':['सोशल मीडिया क्रिएटिव','ಸೋಷಿಯಲ್ ಕ್ರಿಯೇಟಿವ್'],'Logo design':['लोगो डिज़ाइन','ಲೋಗೋ ವಿನ್ಯಾಸ'],'Marketing material':['मार्केटिंग सामग्री','ಮಾರ್ಕೆಟಿಂಗ್ ಸಾಮಗ್ರಿ'],'Menu cards':['मेन्यू कार्ड','ಮೆನು ಕಾರ್ಡ್'],'Posters':['पोस्टर','ಪೋಸ್ಟರ್'],'Banners':['बैनर','ಬ್ಯಾನರ್'],'Brand guide':['ब्रांड गाइड','ಬ್ರ್ಯಾಂಡ್ ಗೈಡ್']};
+function tr(s){var d=D[s];return L&&d?d[L-1]:s}
+/* translate every text node and placeholder from the original English; nodes added later are caught by the observer */
+function apply(){var w=document.createTreeWalker(document.body,4),n,a=[];while(n=w.nextNode())a.push(n);
+ a.forEach(function(n){var p=n.parentNode.nodeName;if(p==='SCRIPT'||p==='STYLE')return;if(n._o===undefined)n._o=n.nodeValue;var k=n._o.trim(),v=L&&D[k]&&D[k][L-1],nv=v?n._o.replace(k,v):n._o;if(n.nodeValue!==nv)n.nodeValue=nv});
+ document.querySelectorAll('[placeholder]').forEach(function(e){if(e._p===undefined)e._p=e.placeholder;var v=L&&D[e._p]&&D[e._p][L-1];e.placeholder=v||e._p})}
+new MutationObserver(function(){if(L)apply()}).observe(document.body,{childList:true,subtree:true});
+$('lg').onchange=function(){L=+this.value;document.documentElement.lang=['en','hi','kn'][L];apply()};
+function $(i){return document.getElementById(i)}
+function wa(t){return "https://wa.me/"+PHONE+"?text="+encodeURIComponent(t)}
+function go(u){var a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()}
+document.querySelectorAll('[data-wa]').forEach(function(a){a.href=wa('Hi LocalGrow Pro, I want to know more about a website for my business.')});
+/* data */
+var SV=[
+['🌐','Website Development','Business sites, landing pages and booking systems.',['Business websites','Landing pages','Portfolio sites','Dynamic websites','Booking systems','Mobile-first design','Fast loading','WhatsApp button']],
+['🛍️','E-Commerce','Online stores that take orders and payments.',['Online stores','Product management','Payment gateways','Order tracking','Discount codes','Stock overview','Customer accounts','Delivery slots']],
+['📱','Mobile Apps','Android, iOS and hybrid apps for your customers.',['Android apps','iOS apps','Hybrid apps','Push alerts','In-app booking','Loyalty points','Easy updates','Store publishing']],
+['📇','CRM Solutions','Know every lead and customer in one place.',['Lead tracking','Customer database','Pipeline management','Task reminders','Reports','Analytics','Integrations','Automation']],
+['🔎','SEO Services','Be found on Google when locals search.',['Technical SEO','Local SEO','Keyword work','Google ranking','Google Business','Speed tuning','Content ideas','Monthly reports']],
+['📣','Digital Marketing','Ads and campaigns that bring real enquiries.',['Facebook ads','Google ads','Social media','Email campaigns','WhatsApp offers','Creatives','Lead forms','Ad reports']],
+['🤖','AI Automation','Chatbots and workflows that save you hours.',['Chatbots','Workflow automation','AI customer support','Lead qualification','Auto replies','Booking assistant','Follow-ups','Data entry']],
+['🎨','Graphic Design','A look your customers remember.',['Branding','Social creatives','Logo design','Marketing material','Menu cards','Posters','Banners','Brand guide']]];
+var IN=[['🏋️','Gym',['Membership plans','Class timetable','Trainer profiles','BMI calculator','Transformations','Renewal alerts']],
+['🛒','Supermarket',['Product catalogue','Daily offers','WhatsApp ordering','Delivery slots','Loyalty points','Store map']],
+['🚗','Car Wash',['Wash packages','Slot booking','Price by car type','Monthly plan','Pickup and drop','Before and after']],
+['💈','Salon',['Services and prices','Book a seat','Stylist profiles','Style gallery','Offers','Location']],
+['🍽️','Restaurant',['Digital menu','Table booking','Online orders','Food gallery','Reviews','Location']],
+['🏥','Hospital',['Doctor profiles','Appointment booking','Departments','Health packages','Emergency contact','Feedback']],
+['🎓','School',['Admission enquiry','Courses and classes','Faculty','Notice board','Results','Gallery']],
+['🏠','Real Estate',['Property listings','Photo tours','EMI calculator','Site visit booking','Agent contact','Locality map']],
+['🏪','Local Shop',['Product showcase','Offers','WhatsApp orders','Map and timings','Reviews','Share link']]];
+var CL=[['#ff8a5c','#e8366b'],['#6be28b','#12a17a'],['#5cc8ff','#3b5bff'],['#ffd75c','#ff8f3b'],['#ff6b6b','#b5179e'],['#7ef0e3','#1b9aaa'],['#ffb347','#d4501f'],['#8ecbff','#2f6fed'],['#c9a0ff','#6a3df0']];
+/* rotating word */
+var W=['Websites','Mobile Apps','CRM Systems','AI Automation','SEO Growth','Marketing','E-Commerce','Lead Generation'],wi=0,rw=$('rw');
+setInterval(function(){rw.classList.add('out');setTimeout(function(){wi=(wi+1)%W.length;rw.textContent=W[wi];rw.classList.remove('out')},320)},2000);
+/* liquid cursor */
+var cv=$('fx'),cx=cv.getContext('2d'),P=[];
+function rs(){cv.width=innerWidth;cv.height=innerHeight}rs();addEventListener('resize',rs);
+addEventListener('pointermove',function(e){for(var i=0;i<3;i++)P.push({x:e.clientX,y:e.clientY,vx:(Math.random()-.5)*1.6,vy:(Math.random()-.5)*1.6,l:1,h:210+Math.random()*130});if(P.length>260)P.splice(0,P.length-260)});
+(function tick(){cx.clearRect(0,0,cv.width,cv.height);P=P.filter(function(p){return p.l>0});P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.l-=.02;cx.beginPath();cx.fillStyle='hsla('+p.h+',95%,62%,'+p.l*.7+')';cx.arc(p.x,p.y,11*p.l+2,0,7);cx.fill()});requestAnimationFrame(tick)})();
+/* cards */
+var ig=$('ig'),sg=$('sg');
+IN.forEach(function(b,i){var t=document.createElement('button');t.className='tile';t.setAttribute('aria-label',b[1]);t.style.setProperty('--c1',CL[i][0]);t.style.setProperty('--c2',CL[i][1]);t.style.setProperty('--d',(i*-.5)+'s');t.innerHTML=ic(b[0])+'<b>'+b[1]+'</b>';
+ t.onclick=function(){openM(b[0],b[1],'What your website can do for your customers.',b[2].concat('Customer CRM'),CL[i],{b:b[1]})};ig.appendChild(t)});
+SV.forEach(function(s,i){var d=document.createElement('button');d.className='glass sc';d.innerHTML='<span class="ib" style="--c1:'+CL[(i+3)%9][0]+';--c2:'+CL[(i+3)%9][1]+'">'+ic(s[0])+'</span><h3>'+s[1]+'</h3><p>'+s[2]+'</p><u>Explore →</u>';
+ d.onclick=function(){openM(s[0],s[1],s[2],s[3],CL[(i+3)%9],{s:s[1]})};sg.appendChild(d)});
+/* orbit modal */
+var ov=$('ov'),orb=$('orb'),pre={};
+function openM(e,t,d,f,c,p){pre=p;ov.className='on';document.body.style.overflow='hidden';ov.style.setProperty('--c1',c[0]);ov.style.setProperty('--c2',c[1]);$('core').innerHTML=ic(e);
+ orb.querySelectorAll('.svc').forEach(function(n){n.remove()});
+ var w=innerWidth,h=innerHeight,r=Math.min(w*.36,h*.28,190),n=f.length;
+ f.forEach(function(x,i){var a=-Math.PI/2+i*2*Math.PI/n,b=document.createElement('button');b.className='svc';b.textContent=x;
+  b.style.setProperty('--x',Math.cos(a)*r*(w>700?1.6:1)+'px');b.style.setProperty('--y',Math.sin(a)*r+'px');
+  b.onclick=function(){orb.querySelectorAll('.svc').forEach(function(q){q.classList.remove('sel')});b.classList.add('sel');$('id').textContent=x};
+  orb.appendChild(b);setTimeout(function(){b.classList.add('on')},120+i*90)});
+ $('it').textContent=t;$('id').textContent=d;$('close').focus()}
+function closeM(){ov.className='';document.body.style.overflow=''}
+$('close').onclick=closeM;
+$('ic').onclick=function(){closeM();if(pre.s)S.s=pre.s;if(pre.b)S.b=pre.b;st=0;R();$('quote').scrollIntoView()};
+/* quote form */
+var S={},st=0;
+var SVN=['Website','E-Commerce','Mobile App','CRM','SEO','Marketing','AI Automation','Design'],BUD=['₹10k–25k','₹25k–50k','₹50k–1L','₹1L–5L','₹5L+'],BIZ=['Restaurant','Gym','Salon','Car Wash','Supermarket','Hospital','School','Real Estate','Other'];
+function tl(a,k){return '<div class="tl">'+a.map(function(x){return '<button class="t'+(S[k]===x?' on':'')+'" data-k="'+k+'" data-v="'+x+'">'+x+'</button>'}).join('')+'</div>'}
+function R(){var f=$('qf'),h='<div class="pb"><i style="width:'+((st+1)/7*100)+'%"></i></div><small>'+tr('Step')+' '+(st+1)+' / 7</small><div class="stp">';
+ if(st==0)h+='<h3>Which service do you need?</h3>'+tl(SVN,'s');
+ if(st==1)h+='<h3>What’s your project budget?</h3>'+tl(BUD,'u');
+ if(st==2)h+='<h3>What type of business?</h3>'+tl(BIZ,'b');
+ if(st==3)h+='<h3>Your contact details</h3><input data-f="n" placeholder="Name" value="'+(S.n||'')+'" autocomplete="name"><input data-f="e" placeholder="Email (optional)" type="email" value="'+(S.e||'')+'"><input data-f="p" placeholder="Phone" type="tel" value="'+(S.p||'')+'" autocomplete="tel"><input data-f="bn" placeholder="Business name" value="'+(S.bn||'')+'"><p class="er" id="er"></p><div class="nv"><button class="b s sm" data-go="-1">Back</button><button class="b p sm" data-go="1">Next</button></div>';
+ if(st==4)h+='<h3>Tell us your requirements</h3><textarea data-f="r" rows="5" placeholder="What should the website or system do?">'+(S.r||'')+'</textarea><div class="nv"><button class="b s sm" data-go="-1">Back</button><button class="b p sm" data-go="1">Review</button></div>';
+ if(st==5)h+='<h3>Review your request</h3><div class="rc"><span>Service</span><b>'+(S.s||'-')+'</b><span>Budget</span><b>'+(S.u||'-')+'</b><span>Business</span><b>'+(S.b||'-')+'</b><span>Name</span><b>'+(S.n||'-')+'</b><span>Phone</span><b>'+(S.p||'-')+'</b>'+(S.plan?'<span>Plan</span><b>'+S.plan+'</b>':'')+'</div><div class="nv"><button class="b s sm" data-go="-1">Back</button><button class="b w sm" id="snd">Send on WhatsApp</button></div>';
+ if(st==6)h+='<div class="ok"><svg viewBox="0 0 52 52" fill="none"><circle cx="26" cy="26" r="24" stroke="#25d366" stroke-width="3"/><path d="M14 27l8 8 16-17" stroke="#25d366" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Thank you!</h3><p style="color:var(--mute)">Tap send in WhatsApp to share your request. Our team will contact you within 24 hours.</p></div>';
+ f.innerHTML=h+'</div>'}
+$('qf').addEventListener('input',function(e){if(e.target.dataset.f)S[e.target.dataset.f]=e.target.value});
+$('qf').addEventListener('click',function(e){var t=e.target;
+ if(t.dataset.k){S[t.dataset.k]=t.dataset.v;R();setTimeout(function(){st++;R()},260)}
+ if(t.dataset.go){var d=+t.dataset.go;
+  if(d>0&&st==3){var ph=(S.p||'').replace(/\D/g,'');if(!(S.n||'').trim()||ph.length<10){$('er').textContent='Please add your name and a 10-digit phone number.';return}if(S.e&&!/^\S+@\S+\.\S+$/.test(S.e)){$('er').textContent='Please check your email address.';return}}
+  st+=d;R()}
+ if(t.id==='snd'){go(wa('Hi LocalGrow Pro, I’m '+S.n+(S.bn?' from '+S.bn:'')+'. Service: '+(S.s||'-')+(S.plan?' ('+S.plan+' plan)':'')+'. Budget: '+(S.u||'-')+'. Business: '+(S.b||'-')+'. Phone: '+S.p+(S.e?'. Email: '+S.e:'')+'. Requirements: '+(S.r||'-')));st=6;R();confetti()}});
+function confetti(){for(var i=0;i<46;i++){var c=document.createElement('span');c.className='cf';c.style.left=(20+Math.random()*60)+'vw';c.style.background='hsl('+(Math.random()*360)+',90%,60%)';c.style.setProperty('--dx',(Math.random()-.5)*300+'px');c.style.animationDelay=Math.random()*.4+'s';document.body.appendChild(c);setTimeout(function(x){x.remove()},2400,c)}}
+R();
+document.querySelectorAll('[data-plan]').forEach(function(b){b.onclick=function(){S.plan=b.dataset.plan;st=0;R();$('quote').scrollIntoView()}});
+/* contact form */
+$('csend').onclick=function(){var n=$('cn').value.trim(),p=$('cph').value.replace(/\D/g,''),m=$('cm2').value.trim();
+ if(!n||p.length<10||!m){$('cer').textContent='Please add your name, a 10-digit phone number and a message.';return}$('cer').textContent='';
+ go(wa('Hi LocalGrow Pro, I’m '+n+'. Phone: '+p+($('ce').value?'. Email: '+$('ce').value:'')+'. '+m))};
+/* reveal and counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||'',t0=performance.now();(function f(t){var k=Math.min(1,(t-t0)/1300);b.textContent=Math.round(n*k)+s;if(k<1)requestAnimationFrame(f)})(t0)});io.unobserve(e.target)})},{threshold:.2});
+document.querySelectorAll('.rv').forEach(function(s){io.observe(s)});
+/* AI assistant */
+var cp=$('cp'),cm=$('cm'),co=$('co');
+function say(t,u){var d=document.createElement('div');d.className='m'+(u?' u':'');d.textContent=t;cm.appendChild(d);cm.scrollTop=cm.scrollHeight}
+function ask(q,o,fn){say(q);co.innerHTML='';o.forEach(function(x){var b=document.createElement('button');b.textContent=x;b.onclick=function(){say(x,1);fn(x)};co.appendChild(b)})}
+function bot(){cm.innerHTML='';
+ ask('Hi! I’ll help you find the right solution. What kind of business do you run?',BIZ,function(x){
+ ask('What matters most right now?',['Get more customers','Take bookings or orders','Look professional online','Track leads and customers','Save time with automation'],function(y){
+  var p=/Track|automation/.test(y)?'Premium':/Look/.test(y)?'Starter':'Growth',sv=/Track/.test(y)?'CRM':/automation/.test(y)?'AI Automation':/bookings/.test(y)?'Website':/more/.test(y)?'SEO':'Website';
+  say('For your '+x.toLowerCase()+', I suggest the '+p+' plan with a focus on '+sv+'.');
+  ask('Shall I start your quote with this?',['Yes, start my quote','Start over'],function(c){if(c[0]==='Y'){S.b=x;S.s=sv;S.plan=p;st=2;R();cp.classList.remove('on');$('quote').scrollIntoView()}else bot()})})})}
+$('cbo').onclick=function(){cp.classList.toggle('on');if(cp.classList.contains('on')&&!cm.children.length)bot()};
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeM();cp.classList.remove('on')}});
+/* legal pages */
+var PG={about:['About us',[['Who we are','LocalGrow Pro builds websites, apps, CRM systems, SEO, AI automation and marketing for local businesses. We’re based in Bangalore.'],['What we believe','A small business deserves a strong online presence without big-agency prices or jargon.'],['How we work','You tell us about your business on WhatsApp. We design, show you a preview, make the changes you ask for, then launch.']]],
+terms:['Terms of service',[['Using this site','This site describes our services. By using it you agree to these terms. Last updated 29 November 2026.'],['Our services','Scope, price and timeline are agreed in writing for each project before work starts.'],['Payments','Prices are quoted per project. Work begins once the advance is received. Taxes such as GST are extra where applicable.'],['Your content','You confirm that the text, images and logos you give us are yours to use.'],['Limits','We can’t promise a specific number of sales or a search ranking. Our liability is limited to the amount you paid for the affected service.'],['Governing law','These terms follow the laws of India. Courts in Bengaluru, Karnataka have jurisdiction.']]],
+privacy:['Privacy policy',[['What we collect','Only what you choose to share: name, phone, email, business details and requirements, through our forms, chat helper or WhatsApp.'],['How we use it','To reply to you, prepare quotes and deliver your project. We don’t sell your details.'],['Where it goes','This site does not store what you type; it opens WhatsApp with your message. WhatsApp’s own privacy policy applies there.'],['Your rights','Under India’s Digital Personal Data Protection Act, 2023, you can ask us to access, correct or delete your data. Message us on WhatsApp.'],['Cookies','We don’t use advertising or tracking cookies on this page.']]],
+contract:['How a project works',[['Scope','We write the pages, features and deliverables in a one-page agreement that you approve before we start.'],['Payment','A common split is 50% advance and 50% before launch. Your quote states the exact terms.'],['Timeline','Most small-business sites take 1 to 3 weeks once we have your content.'],['Revisions','Each package includes agreed rounds of changes. Extra changes are quoted separately.'],['Ownership','Once fully paid, the design and content belong to you. We may show the work in our portfolio unless you ask us not to.'],['Cancelling','Either side can stop with written notice. Work completed up to that point is payable.']]]};
+function route(){var k=location.hash.slice(1),p=PG[k],g=$('pg');if(!p){g.classList.remove('on');return}
+ g.innerHTML='<div class="tabs">'+Object.keys(PG).map(function(x){return '<a class="b s sm" href="#'+x+'">'+PG[x][0]+'</a>'}).join('')+'<a class="b p sm" href="#top">Close</a></div><h1 style="margin:0 0 18px;font-size:clamp(1.8rem,5vw,3rem)">'+p[0]+'</h1><div class="cards">'+p[1].map(function(c){return '<div><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>'}).join('')+'</div>';g.classList.add('on');g.scrollTop=0}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
